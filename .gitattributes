@@ -1,0 +1,2 @@
+*.sh text eol=lf
+rtsp-core/scanner/bin/* text eol=lf

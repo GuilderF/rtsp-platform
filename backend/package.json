@@ -1,0 +1,17 @@
+{
+  "name": "rtsp-backend",
+  "version": "1.1.0",
+  "main": "server.js",
+  "description": "RTSP backend with safe player launch, live updates and health metrics.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "geoip-lite": "^2.0.1",
+    "ws": "^8.20.0"
+  }
+}
