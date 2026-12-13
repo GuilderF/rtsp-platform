@@ -10,7 +10,7 @@ if [ -z "$URL" ]; then
 fi
 
 export DISPLAY=:0
-export XAUTHORITY=/home/vlscorp/.Xauthority
+export XAUTHORITY=$HOME/.Xauthority
 
 ffplay -rtsp_transport tcp \
   -fflags nobuffer \
