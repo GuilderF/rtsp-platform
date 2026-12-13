@@ -49,7 +49,7 @@ if [ "${#STREAMS[@]}" -eq 0 ]; then
 fi
 
 export DISPLAY="${DISPLAY:-:0}"
-export XAUTHORITY="${XAUTHORITY:-/home/vlscorp/.Xauthority}"
+export XAUTHORITY="${XAUTHORITY:-$HOME/.Xauthority}"
 
 for row in "${STREAMS[@]}"; do
   channel="${row%%$'\t'*}"
